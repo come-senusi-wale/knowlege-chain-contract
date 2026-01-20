@@ -13,7 +13,7 @@ const provider = new ethers.JsonRpcProvider(LOCAL_PROVIDER_URL);
 const signer = new ethers.Wallet(PRIVATE_KEY, provider);
 
 // const wallet = new ethers.Wallet(PRIVATE_KEY, provider);
-const contractAddress = "0xd2d5e508c82efc205cafa4ad969a4395babce026";
+const contractAddress = "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512";
 
 const abi = [
     {

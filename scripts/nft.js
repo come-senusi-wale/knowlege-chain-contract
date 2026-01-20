@@ -5,7 +5,7 @@ async function main() {
 
   console.log('Deploying contracts with the account:', deployer.address);
 
-  const usdc = '0x6533158b042775e2fdfef3ca1a782efdbb8eb9b1'; 
+  const usdc = '0x5fbdb2315678afecb367f032d93f642f64180aa3'; 
   const treaturyAddress = '0x70997970C51812dc3A010C7d01b50e0d17dc79C8'; 
   const baseurl = 'https://web.whatsapp.com/'
 
